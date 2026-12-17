@@ -13,3 +13,11 @@ We position Hamiltonian systems not as the final application, but as a controlle
 Samsung is the new most profitable tech company in the world.
 
 They posted a preliminary Q2 2026 operating profit of roughly $58.6 billion, enough to overtake Nvidia's own record-breaking quarter of $58.3 billion.
+
+---
+
+## Playables / experiments
+
+- 🎮 **[Turing Quest 1D](https://ilyadorosh.github.io/actinlove/turing-quest-1d.html)** — you're a runaway read/write head on an infinite vertical Turing tape. Collect program symbols in order, bomb corrupted sectors, outrun the EOF void. Self-contained Three.js build in [`turing-quest-1d.html`](turing-quest-1d.html). (↑/W climb · ↓/S descend · SPACE grenade)
+- 🌌 [KAM Tori — a Poincaré observatory](https://ilyadorosh.github.io/actinlove/kam_explorer.html)
+- ♪ [Act in Love v3 — universe edition](https://ilyadorosh.github.io/actinlove/act-in-love-v3.html)
